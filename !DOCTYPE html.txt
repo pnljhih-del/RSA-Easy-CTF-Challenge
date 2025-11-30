@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Simple Web CTF Challenge</title>
+    <style>
+        body {
+            background: #111;
+            color: #fff;
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to the Web CTF Challenge!</h1>
+    <p>Try to find the hidden flag somewhere in this page 👀</p>
+
+    <!-- Hint: Inspect the page -->
+    <!-- flag{easy_hidden_flag_123} -->
+</body>
+</html>
